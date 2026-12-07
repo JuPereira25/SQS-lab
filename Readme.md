@@ -3,7 +3,7 @@
 
 Este laboratório explora a comunicação entre aplicações usando o Amazon Simple Queue Service (SQS).
 
-A ideia é observar como uma mensagem pode ser enviada para uma fila por um componente e consumida por outro, sem que os dois precisem se comunicar diretamente.
+A ideia é configurar e aprender como uma mensagem pode ser enviada para uma fila por um componente e consumida por outro, sem que os dois precisem se comunicar diretamente.
 
 ## Componentes
 
